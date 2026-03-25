@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --color-background: #f9f5ff;
+  --color-on-background: #2b2a51;
+  --color-primary: #0846ed;
+  --color-on-primary: #f2f1ff;
+  --color-primary-container: #859aff;
+  --color-on-primary-container: #001867;
+  --color-secondary: #00694b;
+  --color-on-secondary: #c7ffe3;
+  --color-secondary-container: #86f8c8;
+  --color-on-secondary-container: #005e43;
+  --color-tertiary: #a03a0f;
+  --color-on-tertiary: #ffefeb;
+  --color-surface: #f9f5ff;
+  --color-on-surface: #2b2a51;
+  --color-surface-variant: #dcd9ff;
+  --color-on-surface-variant: #585781;
+  --color-outline: #74739e;
+  --color-outline-variant: #aba9d7;
+  --color-surface-container-low: #f2efff;
+  --color-surface-container: #e9e5ff;
+  --color-surface-container-high: #e2dfff;
+  --color-surface-container-highest: #dcd9ff;
+  --color-surface-container-lowest: #ffffff;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body;
+  }
+}
